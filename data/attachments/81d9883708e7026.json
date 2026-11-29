@@ -1,0 +1,11 @@
+{
+  "firstname": "Bennie",
+  "lastname": "Bruen",
+  "totalprice": "393",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-06",
+    "checkout": "2026-12-13"
+  },
+  "additionalneeds": "Caesar Salad"
+}
