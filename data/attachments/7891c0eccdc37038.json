@@ -1,0 +1,11 @@
+{
+  "firstname": "Annetta",
+  "lastname": "Pfeffer",
+  "totalprice": "611",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-08",
+    "checkout": "2026-12-15"
+  },
+  "additionalneeds": "French Toast"
+}

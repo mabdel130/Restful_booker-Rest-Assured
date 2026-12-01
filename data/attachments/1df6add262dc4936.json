@@ -1,0 +1,11 @@
+{
+  "firstname": "Trenton",
+  "lastname": "Wisoky",
+  "totalprice": "4491",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-30",
+    "checkout": "2027-03-31"
+  },
+  "additionalneeds": "Airport transfer"
+}

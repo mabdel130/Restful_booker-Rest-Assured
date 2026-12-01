@@ -1,0 +1,19 @@
+18:49:42.386 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO START: Create a booking from payload "booking-no-additional-needs.json"
+18:49:42.409 [TestNG-PoolService-4] INFO  JsonDataReader - Loaded test data 'booking-no-additional-needs.json' with dynamic values resolved
+18:49:42.432 [TestNG-PoolService-4] DEBUG BookingSteps - Payload from test data file booking-no-additional-needs.json: Booking(firstname=Babara, lastname=Ward, totalprice=50, depositpaid=false, bookingdates=BookingDates(checkin=2026-12-02, checkout=2026-12-04), additionalneeds=null)
+18:49:42.435 [TestNG-PoolService-4] INFO  RestClient - --> POST /booking
+18:49:42.587 [TestNG-PoolService-4] INFO  RestClient - <-- POST /booking responded 200 in 152 ms
+18:49:42.593 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+18:49:42.593 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+18:49:42.594 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting body is not empty
+18:49:42.604 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting field 'bookingid' is present
+18:49:42.605 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 132ms is below 30000ms
+18:49:42.609 [TestNG-PoolService-4] INFO  BookingSteps - Created booking id 4613
+18:49:42.609 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+18:49:42.840 [TestNG-PoolService-4] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+18:49:42.841 [TestNG-PoolService-4] INFO  Hooks - Cleaning up booking 4613
+18:49:42.842 [TestNG-PoolService-4] INFO  RestClient - --> POST /auth
+18:49:42.976 [TestNG-PoolService-4] INFO  RestClient - <-- POST /auth responded 200 in 134 ms
+18:49:42.982 [TestNG-PoolService-4] INFO  RestClient - --> DELETE /booking/{id}
+18:49:43.109 [TestNG-PoolService-4] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 127 ms
+18:49:43.109 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO END: Create a booking from payload "booking-no-additional-needs.json" -> PASSED
