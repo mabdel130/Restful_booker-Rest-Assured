@@ -1,0 +1,11 @@
+{
+  "firstname": "Martin",
+  "lastname": "Berge",
+  "totalprice": "147",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-10",
+    "checkout": "2026-12-17"
+  },
+  "additionalneeds": "French Fries with Sausages"
+}

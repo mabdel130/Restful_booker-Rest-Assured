@@ -1,0 +1,11 @@
+{
+  "firstname": "Otis",
+  "lastname": "O'Conner",
+  "totalprice": "4573",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-01",
+    "checkout": "2027-04-02"
+  },
+  "additionalneeds": "Airport transfer"
+}

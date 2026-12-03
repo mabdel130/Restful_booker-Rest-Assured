@@ -1,0 +1,11 @@
+{
+  "firstname": "Maryetta",
+  "lastname": "Senger",
+  "totalprice": "282",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-10",
+    "checkout": "2026-12-17"
+  },
+  "additionalneeds": "Salmon Nigiri"
+}
