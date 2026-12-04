@@ -1,0 +1,11 @@
+{
+  "firstname": "Arcelia",
+  "lastname": "Stiedemann",
+  "totalprice": "3302",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2027-01-03",
+    "checkout": "2027-01-18"
+  },
+  "additionalneeds": "Late checkout"
+}

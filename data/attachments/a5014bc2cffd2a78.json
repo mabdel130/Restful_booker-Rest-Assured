@@ -1,0 +1,11 @@
+{
+  "firstname": "Stacy",
+  "lastname": "Bergnaum",
+  "totalprice": "367",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-11",
+    "checkout": "2026-12-18"
+  },
+  "additionalneeds": "California Maki"
+}
