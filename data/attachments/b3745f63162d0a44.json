@@ -1,0 +1,11 @@
+{
+  "firstname": "Stanford",
+  "lastname": "Reilly",
+  "totalprice": "3807",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2027-01-04",
+    "checkout": "2027-01-19"
+  },
+  "additionalneeds": "Late checkout"
+}

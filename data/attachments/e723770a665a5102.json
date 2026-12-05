@@ -1,0 +1,11 @@
+{
+  "firstname": "Vance",
+  "lastname": "Toy",
+  "totalprice": "565",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-12",
+    "checkout": "2026-12-19"
+  },
+  "additionalneeds": "Vegetable Soup"
+}
