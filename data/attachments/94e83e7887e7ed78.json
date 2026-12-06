@@ -1,0 +1,11 @@
+{
+  "firstname": "Erlene",
+  "lastname": "Kshlerin",
+  "totalprice": "240",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-13",
+    "checkout": "2026-12-20"
+  },
+  "additionalneeds": "Pappardelle alla Bolognese"
+}

@@ -1,0 +1,11 @@
+{
+  "firstname": "Joesph",
+  "lastname": "Spencer",
+  "totalprice": "305",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-13",
+    "checkout": "2026-12-20"
+  },
+  "additionalneeds": "Meatballs with Sauce"
+}
