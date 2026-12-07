@@ -1,0 +1,11 @@
+{
+  "firstname": "Wilburn",
+  "lastname": "Kuhic",
+  "totalprice": "131",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-14",
+    "checkout": "2026-12-21"
+  },
+  "additionalneeds": "Tuna Sashimi"
+}

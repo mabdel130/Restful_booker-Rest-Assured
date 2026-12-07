@@ -1,0 +1,11 @@
+{
+  "firstname": "Sherril",
+  "lastname": "Barton",
+  "totalprice": "549",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-14",
+    "checkout": "2026-12-21"
+  },
+  "additionalneeds": "Pasta Carbonara"
+}

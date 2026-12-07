@@ -1,0 +1,11 @@
+{
+  "firstname": "Stanford",
+  "lastname": "Rippin",
+  "totalprice": "4188",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-05",
+    "checkout": "2027-04-06"
+  },
+  "additionalneeds": "Airport transfer"
+}
