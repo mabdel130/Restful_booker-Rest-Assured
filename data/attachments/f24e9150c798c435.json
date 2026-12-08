@@ -1,0 +1,11 @@
+{
+  "firstname": "Dorcas",
+  "lastname": "Kilback",
+  "totalprice": "5108",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-06",
+    "checkout": "2027-04-07"
+  },
+  "additionalneeds": "Airport transfer"
+}

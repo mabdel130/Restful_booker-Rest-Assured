@@ -1,0 +1,10 @@
+{
+  "firstname": "Demetrius",
+  "lastname": "Windler",
+  "totalprice": "92",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-09",
+    "checkout": "2026-12-11"
+  }
+}
