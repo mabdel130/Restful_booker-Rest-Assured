@@ -1,0 +1,7 @@
+14:25:59.492 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO START: Retrieving a non-existent booking id 99999999 returns 404
+14:25:59.493 [TestNG-PoolService-1] INFO  BookingSteps - Retrieving booking by explicit id 99999999
+14:25:59.494 [TestNG-PoolService-1] INFO  RestClient - --> GET /booking/{id}
+14:25:59.621 [TestNG-PoolService-1] INFO  RestClient - <-- GET /booking/{id} responded 404 in 127 ms
+14:25:59.622 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 404
+14:25:59.622 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 123ms is below 30000ms
+14:25:59.623 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO END: Retrieving a non-existent booking id 99999999 returns 404 -> PASSED

@@ -1,0 +1,11 @@
+{
+  "firstname": "Allene",
+  "lastname": "McClure",
+  "totalprice": "4033",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-08",
+    "checkout": "2027-01-23"
+  },
+  "additionalneeds": "Late checkout"
+}

@@ -1,0 +1,11 @@
+{
+  "firstname": "Annabelle",
+  "lastname": "Huels",
+  "totalprice": "5013",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-07",
+    "checkout": "2027-04-08"
+  },
+  "additionalneeds": "Airport transfer"
+}
