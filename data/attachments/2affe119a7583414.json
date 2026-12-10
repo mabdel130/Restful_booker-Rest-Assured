@@ -1,0 +1,11 @@
+{
+  "firstname": "Adalberto",
+  "lastname": "Tillman",
+  "totalprice": "407",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-17",
+    "checkout": "2026-12-24"
+  },
+  "additionalneeds": "Fish and Chips"
+}
