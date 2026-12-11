@@ -1,0 +1,19 @@
+17:46:34.133 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO START: Create a booking from payload "create-booking.json"
+17:46:34.327 [TestNG-PoolService-3] INFO  JsonDataReader - Loaded test data 'create-booking.json' with dynamic values resolved
+17:46:34.342 [TestNG-PoolService-3] DEBUG BookingSteps - Payload from test data file create-booking.json: Booking(firstname=Gerard, lastname=Kub, totalprice=749, depositpaid=false, bookingdates=BookingDates(checkin=2026-12-18, checkout=2026-12-25), additionalneeds=Stinky Tofu)
+17:46:34.348 [TestNG-PoolService-3] INFO  RestClient - --> POST /booking
+17:46:34.557 [TestNG-PoolService-3] INFO  RestClient - <-- POST /booking responded 200 in 209 ms
+17:46:34.558 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+17:46:34.558 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+17:46:34.558 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting body is not empty
+17:46:34.567 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting field 'bookingid' is present
+17:46:34.567 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 185ms is below 30000ms
+17:46:34.571 [TestNG-PoolService-3] INFO  BookingSteps - Created booking id 2998
+17:46:34.572 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+17:46:34.834 [TestNG-PoolService-3] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+17:46:34.835 [TestNG-PoolService-3] INFO  Hooks - Cleaning up booking 2998
+17:46:34.839 [TestNG-PoolService-3] INFO  RestClient - --> POST /auth
+17:46:35.041 [TestNG-PoolService-3] INFO  RestClient - <-- POST /auth responded 200 in 202 ms
+17:46:35.045 [TestNG-PoolService-3] INFO  RestClient - --> DELETE /booking/{id}
+17:46:35.244 [TestNG-PoolService-3] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 198 ms
+17:46:35.246 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO END: Create a booking from payload "create-booking.json" -> PASSED

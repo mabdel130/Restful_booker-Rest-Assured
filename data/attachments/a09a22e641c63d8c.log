@@ -1,0 +1,26 @@
+17:46:35.850 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO START: Partially update booking name to "Jean-Luc O'Connor"
+17:46:35.852 [TestNG-PoolService-3] INFO  Hooks - Obtaining auth token for an @auth scenario
+17:46:35.853 [TestNG-PoolService-3] INFO  RestClient - --> POST /auth
+17:46:36.040 [TestNG-PoolService-3] INFO  RestClient - <-- POST /auth responded 200 in 187 ms
+17:46:36.048 [TestNG-PoolService-3] DEBUG BookingSteps - Payload from generated data: Booking(firstname=Rudolf, lastname=Bradtke, totalprice=1975, depositpaid=true, bookingdates=BookingDates(checkin=2027-01-03, checkout=2027-01-15), additionalneeds=Lasagne)
+17:46:36.050 [TestNG-PoolService-3] INFO  RestClient - --> POST /booking
+17:46:36.246 [TestNG-PoolService-3] INFO  RestClient - <-- POST /booking responded 200 in 194 ms
+17:46:36.247 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+17:46:36.247 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+17:46:36.247 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting body is not empty
+17:46:36.258 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting field 'bookingid' is present
+17:46:36.263 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 178ms is below 30000ms
+17:46:36.265 [TestNG-PoolService-3] INFO  BookingSteps - Created booking id 3023
+17:46:36.268 [TestNG-PoolService-3] INFO  RestClient - --> PATCH /booking/{id}
+17:46:36.454 [TestNG-PoolService-3] INFO  RestClient - <-- PATCH /booking/{id} responded 200 in 186 ms
+17:46:36.454 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+17:46:36.455 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 178ms is below 30000ms
+17:46:36.459 [TestNG-PoolService-3] INFO  RestClient - --> GET /booking/{id}
+17:46:36.644 [TestNG-PoolService-3] INFO  RestClient - <-- GET /booking/{id} responded 200 in 185 ms
+17:46:36.645 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+17:46:36.646 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+17:46:36.646 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting body is not empty
+17:46:36.650 [TestNG-PoolService-3] INFO  Hooks - Cleaning up booking 3023
+17:46:36.651 [TestNG-PoolService-3] INFO  RestClient - --> DELETE /booking/{id}
+17:46:36.836 [TestNG-PoolService-3] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 184 ms
+17:46:36.837 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO END: Partially update booking name to "Jean-Luc O'Connor" -> PASSED
