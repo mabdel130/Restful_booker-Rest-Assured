@@ -1,0 +1,11 @@
+{
+  "firstname": "Milford",
+  "lastname": "Crooks",
+  "totalprice": "131",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-19",
+    "checkout": "2026-12-26"
+  },
+  "additionalneeds": "Tuna Sashimi"
+}

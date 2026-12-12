@@ -1,0 +1,19 @@
+16:39:34.148 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO START: Create a booking from payload "booking-long-stay.json"
+16:39:34.149 [TestNG-PoolService-1] INFO  JsonDataReader - Loaded test data 'booking-long-stay.json' with dynamic values resolved
+16:39:34.149 [TestNG-PoolService-1] DEBUG BookingSteps - Payload from test data file booking-long-stay.json: Booking(firstname=Bebe, lastname=Pfeffer, totalprice=4495, depositpaid=true, bookingdates=BookingDates(checkin=2027-02-10, checkout=2027-04-11), additionalneeds=Airport transfer)
+16:39:34.150 [TestNG-PoolService-1] INFO  RestClient - --> POST /booking
+16:39:34.401 [TestNG-PoolService-1] INFO  RestClient - <-- POST /booking responded 200 in 249 ms
+16:39:34.401 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+16:39:34.401 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+16:39:34.402 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting body is not empty
+16:39:34.412 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting field 'bookingid' is present
+16:39:34.413 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 237ms is below 30000ms
+16:39:34.415 [TestNG-PoolService-1] INFO  BookingSteps - Created booking id 4521
+16:39:34.415 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+16:39:34.424 [TestNG-PoolService-1] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+16:39:34.424 [TestNG-PoolService-1] INFO  Hooks - Cleaning up booking 4521
+16:39:34.425 [TestNG-PoolService-1] INFO  RestClient - --> POST /auth
+16:39:34.673 [TestNG-PoolService-1] INFO  RestClient - <-- POST /auth responded 200 in 248 ms
+16:39:34.678 [TestNG-PoolService-1] INFO  RestClient - --> DELETE /booking/{id}
+16:39:34.925 [TestNG-PoolService-1] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 247 ms
+16:39:34.926 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO END: Create a booking from payload "booking-long-stay.json" -> PASSED

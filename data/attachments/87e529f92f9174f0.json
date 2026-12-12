@@ -1,0 +1,11 @@
+{
+  "firstname": "Arnoldo",
+  "lastname": "Goodwin",
+  "totalprice": "367",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-19",
+    "checkout": "2026-12-26"
+  },
+  "additionalneeds": "Peking Duck"
+}

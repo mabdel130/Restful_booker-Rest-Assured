@@ -1,0 +1,11 @@
+{
+  "firstname": "Lenard",
+  "lastname": "Kovacek",
+  "totalprice": "5518",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-10",
+    "checkout": "2027-04-11"
+  },
+  "additionalneeds": "Airport transfer"
+}
