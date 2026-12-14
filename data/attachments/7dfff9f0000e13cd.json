@@ -1,0 +1,11 @@
+{
+  "firstname": "Andrew",
+  "lastname": "Breitenberg",
+  "totalprice": "8938",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-12",
+    "checkout": "2027-04-13"
+  },
+  "additionalneeds": "Airport transfer"
+}

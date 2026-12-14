@@ -1,0 +1,11 @@
+17:00:10.419 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO START: Authentication is rejected for "sql injection"
+17:00:10.420 [TestNG-PoolService-1] INFO  AuthSteps - Requesting auth token for user 'admin' OR '1'='1'
+17:00:10.425 [TestNG-PoolService-1] INFO  RestClient - --> POST /auth
+17:00:10.719 [TestNG-PoolService-1] INFO  RestClient - <-- POST /auth responded 200 in 294 ms
+17:00:10.719 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+17:00:10.720 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 256ms is below 30000ms
+17:00:10.720 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+17:00:10.720 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+17:00:10.729 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting field 'reason' equals Bad credentials
+17:00:10.730 [TestNG-PoolService-1] INFO  AuthSteps - Authentication correctly rejected: Bad credentials
+17:00:10.731 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO END: Authentication is rejected for "sql injection" -> PASSED

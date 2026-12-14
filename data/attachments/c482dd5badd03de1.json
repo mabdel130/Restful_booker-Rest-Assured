@@ -1,0 +1,11 @@
+{
+  "firstname": "Julio",
+  "lastname": "Jast",
+  "totalprice": "745",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-21",
+    "checkout": "2026-12-28"
+  },
+  "additionalneeds": "Philadelphia Maki"
+}
