@@ -1,0 +1,13 @@
+21:20:09.169 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO START: Generate a token with valid credentials
+21:20:09.299 [TestNG-PoolService-1] INFO  AuthSteps - Requesting auth token for user 'admin'
+21:20:09.924 [TestNG-PoolService-1] INFO  RestClient - --> POST /auth
+21:20:11.652 [TestNG-PoolService-1] INFO  RestClient - <-- POST /auth responded 200 in 1728 ms
+21:20:11.657 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+21:20:11.666 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 704ms is below 30000ms
+21:20:11.666 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+21:20:11.666 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+21:20:11.667 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting body is not empty
+21:20:12.256 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting field 'token' is present
+21:20:12.257 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 704ms is below 30000ms
+21:20:12.298 [TestNG-PoolService-1] INFO  AuthSteps - Received a valid auth token
+21:20:12.303 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO END: Generate a token with valid credentials -> PASSED

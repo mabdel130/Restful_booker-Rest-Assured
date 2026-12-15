@@ -1,0 +1,10 @@
+{
+  "firstname": "Junior",
+  "lastname": "Considine",
+  "totalprice": "59",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-16",
+    "checkout": "2026-12-18"
+  }
+}

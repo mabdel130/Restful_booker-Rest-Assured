@@ -1,0 +1,19 @@
+21:20:13.489 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO START: Create a booking from payload "booking-long-stay.json"
+21:20:13.489 [TestNG-PoolService-3] INFO  JsonDataReader - Loaded test data 'booking-long-stay.json' with dynamic values resolved
+21:20:13.490 [TestNG-PoolService-3] DEBUG BookingSteps - Payload from test data file booking-long-stay.json: Booking(firstname=Lucy, lastname=Larkin, totalprice=7037, depositpaid=true, bookingdates=BookingDates(checkin=2027-02-13, checkout=2027-04-14), additionalneeds=Airport transfer)
+21:20:13.495 [TestNG-PoolService-3] INFO  RestClient - --> POST /booking
+21:20:13.683 [TestNG-PoolService-3] INFO  RestClient - <-- POST /booking responded 200 in 188 ms
+21:20:13.684 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+21:20:13.684 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+21:20:13.684 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting body is not empty
+21:20:13.694 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting field 'bookingid' is present
+21:20:13.694 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 176ms is below 30000ms
+21:20:13.699 [TestNG-PoolService-3] INFO  BookingSteps - Created booking id 4918
+21:20:13.700 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+21:20:13.713 [TestNG-PoolService-3] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+21:20:13.713 [TestNG-PoolService-3] INFO  Hooks - Cleaning up booking 4918
+21:20:13.714 [TestNG-PoolService-3] INFO  RestClient - --> POST /auth
+21:20:13.904 [TestNG-PoolService-3] INFO  RestClient - <-- POST /auth responded 200 in 190 ms
+21:20:13.906 [TestNG-PoolService-3] INFO  RestClient - --> DELETE /booking/{id}
+21:20:14.093 [TestNG-PoolService-3] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 187 ms
+21:20:14.096 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO END: Create a booking from payload "booking-long-stay.json" -> PASSED
