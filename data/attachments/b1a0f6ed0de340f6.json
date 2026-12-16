@@ -1,0 +1,11 @@
+{
+  "firstname": "Reed",
+  "lastname": "Grady",
+  "totalprice": "7078",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-14",
+    "checkout": "2027-04-15"
+  },
+  "additionalneeds": "Airport transfer"
+}

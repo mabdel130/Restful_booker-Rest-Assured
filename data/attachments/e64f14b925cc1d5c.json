@@ -1,0 +1,11 @@
+{
+  "firstname": "Hue",
+  "lastname": "O'Keefe",
+  "totalprice": "3057",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-15",
+    "checkout": "2027-01-30"
+  },
+  "additionalneeds": "Late checkout"
+}

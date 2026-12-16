@@ -1,0 +1,11 @@
+{
+  "firstname": "Xiao",
+  "lastname": "Schinner",
+  "totalprice": "195",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-23",
+    "checkout": "2026-12-30"
+  },
+  "additionalneeds": "Bruschette with Tomato"
+}
