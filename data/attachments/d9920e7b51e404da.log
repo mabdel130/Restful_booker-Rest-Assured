@@ -1,0 +1,19 @@
+08:09:29.849 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO START: Create a booking from payload "create-booking.json"
+08:09:30.088 [TestNG-PoolService-4] INFO  JsonDataReader - Loaded test data 'create-booking.json' with dynamic values resolved
+08:09:30.094 [TestNG-PoolService-4] DEBUG BookingSteps - Payload from test data file create-booking.json: Booking(firstname=Dusty, lastname=Macejkovic, totalprice=361, depositpaid=true, bookingdates=BookingDates(checkin=2026-12-24, checkout=2026-12-31), additionalneeds=Pasta with Tomato and Basil)
+08:09:30.095 [TestNG-PoolService-4] INFO  RestClient - --> POST /booking
+08:09:30.153 [TestNG-PoolService-4] INFO  RestClient - <-- POST /booking responded 200 in 58 ms
+08:09:30.157 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+08:09:30.158 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+08:09:30.158 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting body is not empty
+08:09:30.171 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting field 'bookingid' is present
+08:09:30.172 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 37ms is below 30000ms
+08:09:30.180 [TestNG-PoolService-4] INFO  BookingSteps - Created booking id 4279
+08:09:30.180 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+08:09:30.621 [TestNG-PoolService-4] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+08:09:30.621 [TestNG-PoolService-4] INFO  Hooks - Cleaning up booking 4279
+08:09:30.624 [TestNG-PoolService-4] INFO  RestClient - --> POST /auth
+08:09:30.670 [TestNG-PoolService-4] INFO  RestClient - <-- POST /auth responded 200 in 46 ms
+08:09:30.672 [TestNG-PoolService-4] INFO  RestClient - --> DELETE /booking/{id}
+08:09:30.723 [TestNG-PoolService-4] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 50 ms
+08:09:30.724 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO END: Create a booking from payload "create-booking.json" -> PASSED
