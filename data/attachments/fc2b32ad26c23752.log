@@ -1,0 +1,11 @@
+07:51:57.229 [TestNG-PoolService-2] INFO  Hooks - ### SCENARIO START: Authentication is rejected for "wrong password"
+07:51:57.385 [TestNG-PoolService-2] INFO  AuthSteps - Requesting auth token for user 'admin'
+07:51:58.172 [TestNG-PoolService-2] INFO  RestClient - --> POST /auth
+07:52:00.263 [TestNG-PoolService-2] INFO  RestClient - <-- POST /auth responded 200 in 2091 ms
+07:52:00.269 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting status code is 200
+07:52:00.277 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting response time 747ms is below 30000ms
+07:52:00.281 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting status code is 200
+07:52:00.281 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting content type is JSON
+07:52:00.999 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting field 'reason' equals Bad credentials
+07:52:01.054 [TestNG-PoolService-2] INFO  AuthSteps - Authentication correctly rejected: Bad credentials
+07:52:01.065 [TestNG-PoolService-2] INFO  Hooks - ### SCENARIO END: Authentication is rejected for "wrong password" -> PASSED

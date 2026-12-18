@@ -1,0 +1,10 @@
+{
+  "firstname": "Lissette",
+  "lastname": "Gorczany",
+  "totalprice": "77",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-19",
+    "checkout": "2026-12-21"
+  }
+}

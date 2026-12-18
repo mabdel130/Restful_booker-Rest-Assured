@@ -1,0 +1,11 @@
+{
+  "firstname": "Susanna",
+  "lastname": "Halvorson",
+  "totalprice": "578",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-25",
+    "checkout": "2027-01-01"
+  },
+  "additionalneeds": "Fish and Chips"
+}
