@@ -1,0 +1,10 @@
+{
+  "firstname": "Marlyn",
+  "lastname": "Watsica",
+  "totalprice": "109",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-20",
+    "checkout": "2026-12-22"
+  }
+}

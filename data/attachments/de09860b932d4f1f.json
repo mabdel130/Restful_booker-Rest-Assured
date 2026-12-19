@@ -1,0 +1,11 @@
+{
+  "firstname": "Tressie",
+  "lastname": "Johnson",
+  "totalprice": "641",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-26",
+    "checkout": "2027-01-02"
+  },
+  "additionalneeds": "Katsu Curry"
+}
