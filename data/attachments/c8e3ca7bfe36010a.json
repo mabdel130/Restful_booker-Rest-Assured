@@ -1,0 +1,11 @@
+{
+  "firstname": "Adolfo",
+  "lastname": "Monahan",
+  "totalprice": "8067",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-18",
+    "checkout": "2027-04-19"
+  },
+  "additionalneeds": "Airport transfer"
+}
