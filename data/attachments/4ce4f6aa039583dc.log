@@ -1,0 +1,19 @@
+08:34:10.045 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO START: Create a booking from payload "booking-long-stay.json"
+08:34:10.046 [TestNG-PoolService-1] INFO  JsonDataReader - Loaded test data 'booking-long-stay.json' with dynamic values resolved
+08:34:10.047 [TestNG-PoolService-1] DEBUG BookingSteps - Payload from test data file booking-long-stay.json: Booking(firstname=Aimee, lastname=Dibbert, totalprice=4608, depositpaid=true, bookingdates=BookingDates(checkin=2027-02-19, checkout=2027-04-20), additionalneeds=Airport transfer)
+08:34:10.048 [TestNG-PoolService-1] INFO  RestClient - --> POST /booking
+08:34:10.311 [TestNG-PoolService-1] INFO  RestClient - <-- POST /booking responded 200 in 263 ms
+08:34:10.312 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting status code is 200
+08:34:10.312 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+08:34:10.312 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting body is not empty
+08:34:10.322 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting field 'bookingid' is present
+08:34:10.323 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting response time 246ms is below 30000ms
+08:34:10.325 [TestNG-PoolService-1] INFO  BookingSteps - Created booking id 1727
+08:34:10.326 [TestNG-PoolService-1] INFO  ApiAssertions - Asserting content type is JSON
+08:34:10.334 [TestNG-PoolService-1] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+08:34:10.335 [TestNG-PoolService-1] INFO  Hooks - Cleaning up booking 1727
+08:34:10.336 [TestNG-PoolService-1] INFO  RestClient - --> POST /auth
+08:34:10.603 [TestNG-PoolService-1] INFO  RestClient - <-- POST /auth responded 200 in 267 ms
+08:34:10.605 [TestNG-PoolService-1] INFO  RestClient - --> DELETE /booking/{id}
+08:34:10.860 [TestNG-PoolService-1] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 255 ms
+08:34:10.861 [TestNG-PoolService-1] INFO  Hooks - ### SCENARIO END: Create a booking from payload "booking-long-stay.json" -> PASSED
