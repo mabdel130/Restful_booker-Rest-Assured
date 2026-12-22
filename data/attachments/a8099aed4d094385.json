@@ -1,0 +1,10 @@
+{
+  "firstname": "Sharie",
+  "lastname": "Heathcote",
+  "totalprice": "67",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-23",
+    "checkout": "2026-12-25"
+  }
+}
