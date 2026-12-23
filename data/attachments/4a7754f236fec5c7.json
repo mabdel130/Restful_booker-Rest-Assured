@@ -1,0 +1,11 @@
+{
+  "firstname": "Hassan",
+  "lastname": "Schroeder",
+  "totalprice": "515",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2026-12-30",
+    "checkout": "2027-01-06"
+  },
+  "additionalneeds": "Risotto with Seafood"
+}
