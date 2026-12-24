@@ -1,0 +1,40 @@
+08:26:32.504 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO START: Full booking lifecycle - create, read, update, delete using "create-booking.json"
+08:26:32.507 [TestNG-PoolService-4] INFO  Hooks - Obtaining auth token for an @auth scenario
+08:26:32.508 [TestNG-PoolService-4] INFO  RestClient - --> POST /auth
+08:26:32.567 [TestNG-PoolService-4] INFO  RestClient - <-- POST /auth responded 200 in 59 ms
+08:26:32.714 [TestNG-PoolService-4] INFO  JsonDataReader - Loaded test data 'create-booking.json' with dynamic values resolved
+08:26:32.729 [TestNG-PoolService-4] DEBUG BookingSteps - Payload from test data file create-booking.json: Booking(firstname=Ami, lastname=Mann, totalprice=383, depositpaid=true, bookingdates=BookingDates(checkin=2026-12-31, checkout=2027-01-07), additionalneeds=Ricotta Stuffed Ravioli)
+08:26:32.731 [TestNG-PoolService-4] INFO  RestClient - --> POST /booking
+08:26:32.802 [TestNG-PoolService-4] INFO  RestClient - <-- POST /booking responded 200 in 69 ms
+08:26:32.803 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+08:26:32.803 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+08:26:32.803 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting body is not empty
+08:26:32.844 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting field 'bookingid' is present
+08:26:32.844 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 45ms is below 30000ms
+08:26:32.856 [TestNG-PoolService-4] INFO  BookingSteps - Created booking id 2998
+08:26:32.858 [TestNG-PoolService-4] INFO  RestClient - --> GET /booking/{id}
+08:26:32.949 [TestNG-PoolService-4] INFO  RestClient - <-- GET /booking/{id} responded 200 in 91 ms
+08:26:32.950 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+08:26:32.950 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+08:26:32.950 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting body is not empty
+08:26:32.958 [TestNG-PoolService-4] INFO  JsonDataReader - Loaded test data 'update-booking.json' with dynamic values resolved
+08:26:32.959 [TestNG-PoolService-4] DEBUG BookingSteps - Payload from test data file update-booking.json: Booking(firstname=Phillip, lastname=Gislason, totalprice=4640, depositpaid=false, bookingdates=BookingDates(checkin=2027-01-23, checkout=2027-02-07), additionalneeds=Late checkout)
+08:26:32.971 [TestNG-PoolService-4] INFO  RestClient - --> PUT /booking/{id}
+08:26:33.039 [TestNG-PoolService-4] INFO  RestClient - <-- PUT /booking/{id} responded 200 in 68 ms
+08:26:33.040 [TestNG-PoolService-4] INFO  BookingSteps - Updated booking 2998 from update-booking.json
+08:26:33.040 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+08:26:33.041 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 47ms is below 30000ms
+08:26:33.042 [TestNG-PoolService-4] INFO  RestClient - --> GET /booking/{id}
+08:26:33.109 [TestNG-PoolService-4] INFO  RestClient - <-- GET /booking/{id} responded 200 in 67 ms
+08:26:33.110 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+08:26:33.110 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+08:26:33.110 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting body is not empty
+08:26:33.114 [TestNG-PoolService-4] INFO  RestClient - --> DELETE /booking/{id}
+08:26:33.185 [TestNG-PoolService-4] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 70 ms
+08:26:33.190 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 201
+08:26:33.191 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 49ms is below 30000ms
+08:26:33.195 [TestNG-PoolService-4] INFO  RestClient - --> GET /booking/{id}
+08:26:33.250 [TestNG-PoolService-4] INFO  RestClient - <-- GET /booking/{id} responded 404 in 55 ms
+08:26:33.250 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 404
+08:26:33.250 [TestNG-PoolService-4] INFO  BookingSteps - Confirmed booking 2998 is gone
+08:26:33.251 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO END: Full booking lifecycle - create, read, update, delete using "create-booking.json" -> PASSED

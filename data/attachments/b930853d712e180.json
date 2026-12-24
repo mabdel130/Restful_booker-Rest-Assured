@@ -1,0 +1,11 @@
+{
+  "firstname": "Ami",
+  "lastname": "Mann",
+  "totalprice": "383",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2026-12-31",
+    "checkout": "2027-01-07"
+  },
+  "additionalneeds": "Ricotta Stuffed Ravioli"
+}
