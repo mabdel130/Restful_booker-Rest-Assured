@@ -1,0 +1,11 @@
+{
+  "firstname": "Stevie",
+  "lastname": "Bins",
+  "totalprice": "2176",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-25",
+    "checkout": "2027-02-09"
+  },
+  "additionalneeds": "Late checkout"
+}

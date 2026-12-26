@@ -1,0 +1,11 @@
+{
+  "firstname": "Meghan",
+  "lastname": "Greenfelder",
+  "totalprice": "7771",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-24",
+    "checkout": "2027-04-25"
+  },
+  "additionalneeds": "Airport transfer"
+}

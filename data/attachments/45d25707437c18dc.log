@@ -1,0 +1,7 @@
+08:18:32.384 [TestNG-PoolService-2] INFO  Hooks - ### SCENARIO START: Ping health check responds
+08:18:32.384 [TestNG-PoolService-2] INFO  CommonSteps - Pinging the API health endpoint
+08:18:32.385 [TestNG-PoolService-2] INFO  RestClient - --> GET /ping
+08:18:32.641 [TestNG-PoolService-2] INFO  RestClient - <-- GET /ping responded 201 in 256 ms
+08:18:32.642 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting status code is 201
+08:18:32.642 [TestNG-PoolService-2] INFO  ApiAssertions - Asserting response time 251ms is below 30000ms
+08:18:32.643 [TestNG-PoolService-2] INFO  Hooks - ### SCENARIO END: Ping health check responds -> PASSED

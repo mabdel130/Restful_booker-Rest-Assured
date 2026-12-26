@@ -1,0 +1,11 @@
+{
+  "firstname": "Roger",
+  "lastname": "Bayer",
+  "totalprice": "325",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-02",
+    "checkout": "2027-01-09"
+  },
+  "additionalneeds": "Teriyaki Chicken Donburi"
+}
