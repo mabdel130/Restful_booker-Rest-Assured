@@ -1,0 +1,11 @@
+{
+  "firstname": "Rosana",
+  "lastname": "Goodwin",
+  "totalprice": "5082",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-25",
+    "checkout": "2027-04-26"
+  },
+  "additionalneeds": "Airport transfer"
+}
