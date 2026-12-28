@@ -1,0 +1,11 @@
+09:28:44.637 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO START: Authentication is rejected for "unknown user"
+09:28:44.788 [TestNG-PoolService-3] INFO  AuthSteps - Requesting auth token for user 'intruder'
+09:28:45.532 [TestNG-PoolService-3] INFO  RestClient - --> POST /auth
+09:28:47.586 [TestNG-PoolService-3] INFO  RestClient - <-- POST /auth responded 200 in 2054 ms
+09:28:47.597 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+09:28:47.609 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 792ms is below 30000ms
+09:28:47.609 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+09:28:47.610 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+09:28:48.295 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting field 'reason' equals Bad credentials
+09:28:48.346 [TestNG-PoolService-3] INFO  AuthSteps - Authentication correctly rejected: Bad credentials
+09:28:48.367 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO END: Authentication is rejected for "unknown user" -> PASSED

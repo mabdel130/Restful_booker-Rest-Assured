@@ -1,0 +1,11 @@
+{
+  "firstname": "Remedios",
+  "lastname": "Raynor",
+  "totalprice": "6848",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-26",
+    "checkout": "2027-04-27"
+  },
+  "additionalneeds": "Airport transfer"
+}

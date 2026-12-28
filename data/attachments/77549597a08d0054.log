@@ -1,0 +1,11 @@
+09:28:44.636 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO START: Authentication is rejected for "empty credentials"
+09:28:44.788 [TestNG-PoolService-4] INFO  AuthSteps - Requesting auth token for user ''
+09:28:45.534 [TestNG-PoolService-4] INFO  RestClient - --> POST /auth
+09:28:47.586 [TestNG-PoolService-4] INFO  RestClient - <-- POST /auth responded 200 in 2052 ms
+09:28:47.597 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+09:28:47.606 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting response time 789ms is below 30000ms
+09:28:47.607 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting status code is 200
+09:28:47.610 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting content type is JSON
+09:28:48.294 [TestNG-PoolService-4] INFO  ApiAssertions - Asserting field 'reason' equals Bad credentials
+09:28:48.348 [TestNG-PoolService-4] INFO  AuthSteps - Authentication correctly rejected: Bad credentials
+09:28:48.356 [TestNG-PoolService-4] INFO  Hooks - ### SCENARIO END: Authentication is rejected for "empty credentials" -> PASSED

@@ -1,0 +1,11 @@
+{
+  "firstname": "Earnest",
+  "lastname": "Stroman",
+  "totalprice": "2317",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-27",
+    "checkout": "2027-02-11"
+  },
+  "additionalneeds": "Late checkout"
+}
