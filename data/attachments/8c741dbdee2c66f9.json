@@ -1,0 +1,11 @@
+{
+  "firstname": "Alethia",
+  "lastname": "Wehner",
+  "totalprice": "785",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-05",
+    "checkout": "2027-01-12"
+  },
+  "additionalneeds": "Chicken Fajitas"
+}
