@@ -1,0 +1,11 @@
+{
+  "firstname": "Emilie",
+  "lastname": "Rau",
+  "totalprice": "5171",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-02-28",
+    "checkout": "2027-04-29"
+  },
+  "additionalneeds": "Airport transfer"
+}

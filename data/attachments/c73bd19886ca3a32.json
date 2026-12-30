@@ -1,0 +1,11 @@
+{
+  "firstname": "Bong",
+  "lastname": "Greenfelder",
+  "totalprice": "888",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2027-01-06",
+    "checkout": "2027-01-13"
+  },
+  "additionalneeds": "Pasta with Tomato and Basil"
+}
