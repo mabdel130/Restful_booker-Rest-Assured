@@ -1,0 +1,10 @@
+{
+  "firstname": "Georgetta",
+  "lastname": "Greenholt",
+  "totalprice": "90",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2027-01-03",
+    "checkout": "2027-01-05"
+  }
+}

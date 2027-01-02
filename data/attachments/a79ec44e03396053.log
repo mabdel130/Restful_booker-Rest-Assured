@@ -1,0 +1,19 @@
+08:51:47.945 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO START: Create a booking from payload "booking-long-stay.json"
+08:51:47.948 [TestNG-PoolService-3] INFO  JsonDataReader - Loaded test data 'booking-long-stay.json' with dynamic values resolved
+08:51:47.948 [TestNG-PoolService-3] DEBUG BookingSteps - Payload from test data file booking-long-stay.json: Booking(firstname=Annelle, lastname=Mitchell, totalprice=5229, depositpaid=true, bookingdates=BookingDates(checkin=2027-03-03, checkout=2027-05-02), additionalneeds=Airport transfer)
+08:51:47.949 [TestNG-PoolService-3] INFO  RestClient - --> POST /booking
+08:51:48.085 [TestNG-PoolService-3] INFO  RestClient - <-- POST /booking responded 200 in 136 ms
+08:51:48.086 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting status code is 200
+08:51:48.086 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+08:51:48.086 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting body is not empty
+08:51:48.097 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting field 'bookingid' is present
+08:51:48.097 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting response time 128ms is below 30000ms
+08:51:48.100 [TestNG-PoolService-3] INFO  BookingSteps - Created booking id 451
+08:51:48.100 [TestNG-PoolService-3] INFO  ApiAssertions - Asserting content type is JSON
+08:51:48.112 [TestNG-PoolService-3] INFO  BookingSteps - Response conforms to schema create-booking-schema.json
+08:51:48.112 [TestNG-PoolService-3] INFO  Hooks - Cleaning up booking 451
+08:51:48.113 [TestNG-PoolService-3] INFO  RestClient - --> POST /auth
+08:51:48.247 [TestNG-PoolService-3] INFO  RestClient - <-- POST /auth responded 200 in 134 ms
+08:51:48.248 [TestNG-PoolService-3] INFO  RestClient - --> DELETE /booking/{id}
+08:51:48.380 [TestNG-PoolService-3] INFO  RestClient - <-- DELETE /booking/{id} responded 201 in 131 ms
+08:51:48.380 [TestNG-PoolService-3] INFO  Hooks - ### SCENARIO END: Create a booking from payload "booking-long-stay.json" -> PASSED

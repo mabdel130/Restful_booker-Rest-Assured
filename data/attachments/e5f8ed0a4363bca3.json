@@ -1,0 +1,11 @@
+{
+  "firstname": "Jeff",
+  "lastname": "Bergnaum",
+  "totalprice": "2774",
+  "depositpaid": "false",
+  "bookingdates": {
+    "checkin": "2027-02-01",
+    "checkout": "2027-02-16"
+  },
+  "additionalneeds": "Late checkout"
+}

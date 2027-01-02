@@ -1,0 +1,11 @@
+{
+  "firstname": "Tegan",
+  "lastname": "Lehner",
+  "totalprice": "435",
+  "depositpaid": "true",
+  "bookingdates": {
+    "checkin": "2027-01-09",
+    "checkout": "2027-01-16"
+  },
+  "additionalneeds": "Tiramisù"
+}
